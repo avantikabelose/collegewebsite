@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+}
+
+/* HEADER */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #003366;
+    padding: 10px 40px;
+    color: white;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 70px;
+    margin-right: 15px;
+}
+
+.college-name h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.college-name p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    width: 100%;
+}
+
+.hero-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    color: white;
+    max-width: 450px;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.apply-btn {
+    padding: 12px 20px;
+    background: #ff9800;
+    border: none;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* PROGRAMS */
+.programs-wrapper {
+    padding: 40px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+}
+
+.section-subtitle {
+    color: #555;
+}
+
+.programs-grid {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.program-card {
+    background: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+}
+
+.program-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+/* PRINCIPAL SECTION */
+.principal-section {
+    padding: 60px;
+    text-align: center;
+}
+
+.principal-card {
+    background: white;
+    width: 70%;
+    margin: 20px auto;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 10px #ccc;
+    overflow: hidden;
+}
+
+.principal-img {
+    width: 40%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.principal-text {
+    padding: 20px;
+    text-align: left;
+}
+
+/* RECRUITERS SECTION */
+.recruiters-section {
+    background: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.recruiters-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.recruiters-logos img {
+    height: 60px;
+    object-fit: contain;
+}
